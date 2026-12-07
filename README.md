@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:171336,100:38BDF8&height=180&section=header&text=ADITYA%20FIRMANSAH&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Developer%20%7C%20%40Frmnshaditya&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:171336,100:0EA5E9&height=175&section=header&text=ADITYA%20FIRMANSAH&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Developer%20%7C%20%40Frmnshaditya&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
@@ -22,12 +22,8 @@
 const adityaFirmansah = {
   name: "ADITYA FIRMANSAH",
   handle: "@Frmnshaditya",
-  role: "Developer & Builder",
-  stack: {
-    languages: ["HTML", "CSS", "JS", "TS", "PHP", "Python", "Java", "C++", "C"],
-    databases: ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Firebase"],
-    frameworks: ["Node.js", "Express", "React", "Laravel", "Tailwind"]
-  },
+  role: "Software Developer & Builder",
+  focus: ["Web Development", "App Building", "Problem Solving"],
   contact: {
     linkedin: "[https://www.linkedin.com/in/aditya-firmansah-2771233b2](https://www.linkedin.com/in/aditya-firmansah-2771233b2)",
     email: "firmansyahaditya384@gmail.com"
