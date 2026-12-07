@@ -1,32 +1,30 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:171336,100:0EA5E9&height=175&section=header&text=ADITYA%20FIRMANSAH&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Developer%20%7C%20%40Frmnshaditya&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
-</div>
+<!-- Header animasi gelombang -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%2C%20I'm%20Frmnshaditya&fontSize=40&animation=fadeIn&fontAlignY=35" />
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/aditya-firmansah-2771233b2?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<!-- Teks mengetik -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Web+Developer;Eventfordisability+Project;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
-  <a href="mailto:firmansyahaditya384@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Frmnshaditya">
-    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-</div>
+</p>
 
-<br />
+<!-- Badge tech stack (silakan sesuaikan) -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,git" />
+</p>
 
-### ⚡ whoami
+<!-- Statistik GitHub -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Frmnshaditya&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frmnshaditya&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-```ts
-const adityaFirmansah = {
-  name: "ADITYA FIRMANSAH",
-  handle: "@Frmnshaditya",
-  role: "Software Developer & Builder",
-  focus: ["Web Development", "App Building", "Problem Solving"],
-  contact: {
-    linkedin: "[https://www.linkedin.com/in/aditya-firmansah-2771233b2](https://www.linkedin.com/in/aditya-firmansah-2771233b2)",
-    email: "firmansyahaditya384@gmail.com"
-  },
-  mantra: "Build useful things and keep shipping."
-};
+<!-- Ular kontribusi (hasil workflow kamu), otomatis ikut mode terang/gelap -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frmnshaditya/Frmnshaditya/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Frmnshaditya/Frmnshaditya/output/github-contribution-grid-snake.svg" />
+  <img alt="snake contribution graph" src="https://raw.githubusercontent.com/Frmnshaditya/Frmnshaditya/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<!-- Footer gelombang -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
